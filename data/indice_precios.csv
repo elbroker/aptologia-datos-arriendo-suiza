@@ -1,0 +1,46 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+Basel (Suiza),alquiler,todos,555,2350,1840.0,2965.0,2757,34.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-basel-suiza,diciembre de 2026
+Basel (Suiza),alquiler,Apartamentos,474,2480,,,2909,34.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-basel-suiza,diciembre de 2026
+Basel (Suiza),alquiler,Habitaciones,77,1160,,,1361,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-basel-suiza,diciembre de 2026
+Bellinzona (Suiza),alquiler,todos,137,2000,1570.0,2560.0,2346,23.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-bellinzona-suiza,diciembre de 2026
+Bellinzona (Suiza),alquiler,Apartamentos,126,2050,,,2405,23.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-bellinzona-suiza,diciembre de 2026
+Bern (Suiza),alquiler,todos,364,2320,1438.0,3070.0,2722,33.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-bern-suiza,diciembre de 2026
+Bern (Suiza),alquiler,Apartamentos,273,2660,,,3121,33.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-bern-suiza,diciembre de 2026
+Bern (Suiza),alquiler,Habitaciones,87,1060,,,1244,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-bern-suiza,diciembre de 2026
+Biel/Bienne (Suiza),alquiler,todos,140,2035,1750.0,2595.0,2387,26.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-biel-bienne-suiza,diciembre de 2026
+Biel/Bienne (Suiza),alquiler,Apartamentos,133,2070,,,2428,26.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-biel-bienne-suiza,diciembre de 2026
+Biel (Suiza),alquiler,todos,102,2015,1750.0,2440.0,2364,26.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-biel-suiza,diciembre de 2026
+Biel (Suiza),alquiler,Apartamentos,94,2040,,,2393,25.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-biel-suiza,diciembre de 2026
+Fribourg (Suiza),alquiler,todos,169,2210,1710.0,2610.0,2593,29.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-fribourg-suiza,diciembre de 2026
+Fribourg (Suiza),alquiler,Apartamentos,151,2300,,,2698,29.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-fribourg-suiza,diciembre de 2026
+Genf (Suiza),alquiler,todos,123,2460,1500.0,3935.0,2886,46.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-genf-suiza,diciembre de 2026
+Genf (Suiza),alquiler,Apartamentos,85,3620,,,4247,46.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-genf-suiza,diciembre de 2026
+Genf (Suiza),alquiler,Habitaciones,38,1345,,,1578,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-genf-suiza,diciembre de 2026
+Genève (Suiza),alquiler,todos,261,3790,2560.0,5690.0,4446,48.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-ginebra-suiza,diciembre de 2026
+Genève (Suiza),alquiler,Apartamentos,233,4110,,,4822,47.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-ginebra-suiza,diciembre de 2026
+La Chaux-de-Fonds (Suiza),alquiler,todos,163,1500,1280.0,1730.0,1760,20.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-la-chaux-de-fonds-suiza,diciembre de 2026
+La Chaux-de-Fonds (Suiza),alquiler,Apartamentos,160,1505,,,1766,20.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-la-chaux-de-fonds-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,todos,442,2480,1802.0,3210.0,2909,38.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-lausanne-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,Apartamentos,360,2730,,,3203,38.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-lausanne-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,Habitaciones,70,1290,,,1513,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-lausanne-suiza,diciembre de 2026
+Lugano (Suiza),alquiler,todos,312,2250,1655.0,3090.0,2640,29.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-lugano-suiza,diciembre de 2026
+Lugano (Suiza),alquiler,Apartamentos,282,2390,,,2804,29.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-lugano-suiza,diciembre de 2026
+Luzern (Suiza),alquiler,todos,223,2390,1337.0,3230.0,2804,37.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-luzern-suiza,diciembre de 2026
+Luzern (Suiza),alquiler,Apartamentos,154,2835,,,3326,38.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-luzern-suiza,diciembre de 2026
+Luzern (Suiza),alquiler,Habitaciones,67,1200,,,1408,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-luzern-suiza,diciembre de 2026
+Solothurn (Suiza),alquiler,todos,104,2125,1840.0,2535.0,2493,25.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-solothurn-suiza,diciembre de 2026
+Solothurn (Suiza),alquiler,Apartamentos,95,2140,,,2511,25.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-solothurn-suiza,diciembre de 2026
+St. Gallen (Suiza),alquiler,todos,387,1720,1060.0,2290.0,2018,26.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-st-gallen-suiza,diciembre de 2026
+St. Gallen (Suiza),alquiler,Apartamentos,274,2050,,,2405,26.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-st-gallen-suiza,diciembre de 2026
+St. Gallen (Suiza),alquiler,Habitaciones,110,895,,,1050,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-st-gallen-suiza,diciembre de 2026
+Suiza,alquiler,todos,19833,2320,1710.0,3140.0,2722,28.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,Apartamentos,16202,2460,,,2886,29.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,Casas,908,3830,,,4493,22.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,Estudios y apartaestudios,79,1660,,,1947,50.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,Habitaciones,2644,1230,,,1443,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-suiza,diciembre de 2026
+Winterthur (Suiza),alquiler,todos,211,2430,1350.0,3260.0,2851,35.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-winterthur-suiza,diciembre de 2026
+Winterthur (Suiza),alquiler,Apartamentos,142,2865,,,3361,35.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-winterthur-suiza,diciembre de 2026
+Winterthur (Suiza),alquiler,Habitaciones,66,1290,,,1513,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-winterthur-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,todos,2011,3050,2050.0,4080.0,3578,46.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-zurich-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,Apartamentos,1516,3530,,,4141,46.0,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-zurich-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,Habitaciones,480,1610,,,1889,,CHF,Suiza,https://www.aptologia.com/estudios/indice-precios-alquiler-zurich-suiza,diciembre de 2026

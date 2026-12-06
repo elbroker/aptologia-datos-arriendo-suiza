@@ -1,0 +1,8 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Basel (Suiza),alquiler,109,1,0,4,100,100,Suiza,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-basel-suiza,diciembre de 2026
+Bern (Suiza),alquiler,89,2,1,4,100,100,Suiza,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-bern-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,66,2,0,4,100,100,Suiza,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-lausanne-suiza,diciembre de 2026
+Lugano (Suiza),alquiler,60,3,1,4,100,100,Suiza,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-lugano-suiza,diciembre de 2026
+St. Gallen (Suiza),alquiler,63,1,0,4,100,100,Suiza,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-st-gallen-suiza,diciembre de 2026
+Suiza,alquiler,3504,2,1,4,100,100,Suiza,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,393,2,0,4,100,100,Suiza,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-zurich-suiza,diciembre de 2026

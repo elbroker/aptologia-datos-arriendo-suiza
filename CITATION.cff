@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas estos datos, cítalos así / If you use this data, please cite it as below."
+title: "Datos abiertos de arriendo y alquiler de vivienda en Suiza"
+type: dataset
+authors:
+  - name: "Aptología"
+    website: "https://www.aptologia.com"
+date-released: "2026-12-06"
+license: CC-BY-4.0
+url: "https://www.aptologia.com/estudios"
+repository-code: "https://github.com/elbroker/aptologia-datos-arriendo-suiza"
+keywords:
+  - vivienda
+  - housing
+  - real estate
+  - rent
+  - open data

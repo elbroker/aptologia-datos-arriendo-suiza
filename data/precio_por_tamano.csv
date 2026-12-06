@@ -1,0 +1,37 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+Basel (Suiza),alquiler,<40,51,1610,49,1889,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-basel-suiza,diciembre de 2026
+Basel (Suiza),alquiler,40-69,135,2120,37,2487,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-basel-suiza,diciembre de 2026
+Basel (Suiza),alquiler,70-99,170,2600,32,3050,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-basel-suiza,diciembre de 2026
+Basel (Suiza),alquiler,100-149,49,3420,29,4012,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-basel-suiza,diciembre de 2026
+Bern (Suiza),alquiler,40-69,49,2130,35,2499,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bern-suiza,diciembre de 2026
+Bern (Suiza),alquiler,70-99,87,2690,32,3156,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bern-suiza,diciembre de 2026
+Bern (Suiza),alquiler,100-149,49,3530,29,4141,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-bern-suiza,diciembre de 2026
+Genève (Suiza),alquiler,<40,35,2180,67,2558,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-ginebra-suiza,diciembre de 2026
+Genève (Suiza),alquiler,40-69,48,2850,51,3344,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-ginebra-suiza,diciembre de 2026
+Genève (Suiza),alquiler,70-99,48,4110,49,4822,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-ginebra-suiza,diciembre de 2026
+Genève (Suiza),alquiler,100-149,40,5485,45,6435,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-ginebra-suiza,diciembre de 2026
+Genève (Suiza),alquiler,150+,43,7520,38,8822,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-ginebra-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,<40,37,1650,64,1936,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lausanne-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,40-69,102,2300,42,2698,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lausanne-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,70-99,99,2890,36,3390,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lausanne-suiza,diciembre de 2026
+Lausanne (Suiza),alquiler,100-149,54,3780,33,4435,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lausanne-suiza,diciembre de 2026
+Lugano (Suiza),alquiler,40-69,59,1800,31,2112,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lugano-suiza,diciembre de 2026
+Lugano (Suiza),alquiler,70-99,82,2390,29,2804,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lugano-suiza,diciembre de 2026
+Lugano (Suiza),alquiler,100-149,42,2700,24,3168,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lugano-suiza,diciembre de 2026
+Lugano (Suiza),alquiler,150+,48,5535,26,6493,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lugano-suiza,diciembre de 2026
+St. Gallen (Suiza),alquiler,40-69,61,1710,31,2006,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-st-gallen-suiza,diciembre de 2026
+St. Gallen (Suiza),alquiler,70-99,74,2170,26,2546,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-st-gallen-suiza,diciembre de 2026
+St. Gallen (Suiza),alquiler,100-149,56,2580,22,3027,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-st-gallen-suiza,diciembre de 2026
+Suiza,alquiler,<40,803,1490,53,1748,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,40-69,2930,1990,35,2335,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,70-99,4663,2460,29,2886,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,100-149,3456,2940,25,3449,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-suiza,diciembre de 2026
+Suiza,alquiler,150+,2346,3790,20,4446,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-suiza,diciembre de 2026
+Winterthur (Suiza),alquiler,40-69,32,2445,40,2868,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-winterthur-suiza,diciembre de 2026
+Winterthur (Suiza),alquiler,70-99,45,2880,35,3379,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-winterthur-suiza,diciembre de 2026
+Winterthur (Suiza),alquiler,100-149,33,3650,31,4282,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-winterthur-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,<40,117,2530,84,2968,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-zurich-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,40-69,411,2900,52,3402,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-zurich-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,70-99,511,3620,44,4247,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-zurich-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,100-149,248,4600,40,5397,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-zurich-suiza,diciembre de 2026
+Zürich (Suiza),alquiler,150+,100,6480,35,7602,CHF,Suiza,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-zurich-suiza,diciembre de 2026
